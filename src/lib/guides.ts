@@ -1416,6 +1416,68 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: "how-to-make-a-qr-code-for-a-google-drive-file",
+    title: "How to Make a QR Code for a Google Drive File or Folder",
+    description:
+      "Share a Google Drive file, folder, PDF or photo album with a QR code. Set the sharing link correctly, make the code, and test it so anyone can open it.",
+    excerpt:
+      "A QR code can open a Drive file or folder in one scan, as long as the sharing setting allows it.",
+    published: "2026-11-29",
+    updated: "2026-11-29",
+    readMinutes: 4,
+    tool: { href: "/", label: "Make a QR code now" },
+    sections: [
+      {
+        heading: "Step 1: set the sharing option",
+        paragraphs: [
+          "In Google Drive, right-click the file or folder and choose Share. Under General access, change Restricted to Anyone with the link, and choose Viewer so people can open but not edit. If the file stays restricted, scanners will see an access request page instead of the file.",
+        ],
+      },
+      {
+        heading: "Step 2: copy the link",
+        paragraphs: [
+          "Click Copy link in the same Share window. For a folder, the link opens the folder contents; for a file, it opens a preview with a download option.",
+        ],
+      },
+      {
+        heading: "Step 3: turn it into a QR code",
+        paragraphs: [
+          "Paste the link into the website box in QR Vibe, add your logo and colors if you like, wait for the live scan check to pass, then download PNG or SVG. The link is stored in the code itself, so the code does not expire.",
+        ],
+      },
+      {
+        heading: "Good uses",
+        paragraphs: ["A Drive QR code suits content that people need to open on a phone:"],
+        list: [
+          "Menus, price lists and brochures saved as PDF.",
+          "Event photo albums and shared folders.",
+          "Forms, templates and handouts for classes or meetings.",
+          "Manuals and product guides on packaging.",
+        ],
+      },
+      {
+        heading: "Keep it working",
+        paragraphs: [
+          "The code opens the link, not a copy of the file. If you delete the file, move it out of sharing or change access back to Restricted, scans will fail. To update content, replace the file's contents with the same name using Manage versions, instead of uploading a new file with a new link.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I make a QR code for a Google Drive file?",
+        a: "Set the file's access to Anyone with the link, copy the link, paste it into a QR code generator such as QR Vibe, and download the code. Test it on a phone that is not signed in to your account.",
+      },
+      {
+        q: "Why does my Drive QR code ask for access?",
+        a: "The file is still restricted. Change General access to Anyone with the link, and choose Viewer.",
+      },
+      {
+        q: "Can I update the file without changing the QR code?",
+        a: "Yes. Use Manage versions to upload a new version of the same file. The link and the QR code stay the same.",
+      },
+    ],
+  },
 ];
 
 export function getGuide(slug: string) {
