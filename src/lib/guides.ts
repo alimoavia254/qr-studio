@@ -1478,6 +1478,74 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: "how-to-make-a-qr-code-for-your-linkedin-profile",
+    title: "How to Make a QR Code for Your LinkedIn Profile",
+    description:
+      "Put your LinkedIn profile on a business card, résumé or conference badge with a QR code. Copy your profile link, make the code, and test it before you print.",
+    excerpt:
+      "A LinkedIn QR code lets people open your profile with one scan, ideal for networking events and printed résumés.",
+    published: "2026-11-30",
+    updated: "2026-11-30",
+    readMinutes: 4,
+    tool: { href: "/", label: "Make a QR code now" },
+    sections: [
+      {
+        heading: "Step 1: copy your profile link",
+        paragraphs: [
+          "Open your LinkedIn profile in a browser and copy the address from the address bar. It looks like linkedin.com/in/your-name. You can shorten it by editing your public profile URL in LinkedIn settings, which also makes the QR code cleaner and easier to scan.",
+        ],
+      },
+      {
+        heading: "Step 2: check your public profile settings",
+        paragraphs: [
+          "People who are not signed in to LinkedIn only see what your public profile allows. Open the link in a private window to see what a stranger sees, and adjust your visibility settings if you want them to see more or less.",
+        ],
+      },
+      {
+        heading: "Step 3: make the QR code",
+        paragraphs: [
+          "Paste the link into the website box in QR Vibe, pick colors with strong contrast, optionally add your logo, wait for the live scan check to pass, then download PNG for screens or SVG for print. The link is stored in the code, so it does not expire.",
+        ],
+      },
+      {
+        heading: "Where to use it",
+        paragraphs: ["A profile QR code works best where someone is already holding a phone:"],
+        list: [
+          "Business cards and name badges.",
+          "Résumés and portfolios.",
+          "Slides at the end of a talk.",
+          "Booth signs and event posters.",
+        ],
+      },
+      {
+        heading: "The LinkedIn app has its own code",
+        paragraphs: [
+          "The LinkedIn mobile app also has a built-in QR code feature, found through the search bar, that others can scan inside the app. A code made with a generator opens your profile link in any phone camera, including for people who do not have the app, and you can add your own colors and logo.",
+        ],
+      },
+      {
+        heading: "Test before you print",
+        paragraphs: [
+          "Scan the code with at least two phones, from the distance people will use, and confirm it opens your profile. If you change your profile URL later, make a new code, because the old one points to the old address.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I make a QR code for my LinkedIn profile?",
+        a: "Copy your profile link from the browser, paste it into a QR code generator such as QR Vibe, and download the code. Test it with your phone camera before printing.",
+      },
+      {
+        q: "Does a LinkedIn QR code expire?",
+        a: "A code made with QR Vibe stores the link directly, so it does not expire. It stops working only if your profile URL changes or the profile is removed.",
+      },
+      {
+        q: "Can I put a LinkedIn QR code on a business card?",
+        a: "Yes. Keep it at least 2 cm wide, use dark dots on a light background, and test the printed card before ordering a full batch.",
+      },
+    ],
+  },
 ];
 
 export function getGuide(slug: string) {
