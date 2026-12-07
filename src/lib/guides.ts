@@ -1546,6 +1546,68 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: "how-to-make-a-qr-code-for-a-spotify-playlist",
+    title: "How to Make a QR Code for a Spotify Playlist, Album or Podcast",
+    description:
+      "Share a Spotify playlist, album, artist or podcast with a QR code. Copy the share link, make the code, and test it so listeners can open it in one scan.",
+    excerpt:
+      "A QR code can send people straight to your playlist, album or podcast, useful on posters, cafe tables and event tickets.",
+    published: "2026-12-07",
+    updated: "2026-12-07",
+    readMinutes: 4,
+    tool: { href: "/", label: "Make a QR code now" },
+    sections: [
+      {
+        heading: "Step 1: copy the share link",
+        paragraphs: [
+          "In Spotify, open the playlist, album, artist or podcast. Use the three-dot menu, choose Share, then Copy link. The link opens the content in the Spotify app if it is installed, or in a web page if it is not.",
+        ],
+      },
+      {
+        heading: "Step 2: make the QR code",
+        paragraphs: [
+          "Paste the link into the website box in QR Vibe, choose colors with strong contrast, optionally add your logo, wait for the live scan check to pass, then download PNG for screens or SVG for print. The link is stored in the code itself, so the code does not expire.",
+        ],
+      },
+      {
+        heading: "Step 3: check the playlist is public",
+        paragraphs: [
+          "A private playlist cannot be opened by other people. In Spotify, make the playlist public before you print the code, then scan it from a phone that is not signed in to your account to see what a listener sees.",
+        ],
+      },
+      {
+        heading: "Good places to use it",
+        paragraphs: ["A music QR code works wherever people are already near a phone:"],
+        list: [
+          "Cafe tables and shop counters with a house playlist.",
+          "Wedding and event signs with a shared playlist.",
+          "Posters, flyers and merch for a band or artist.",
+          "Podcast stickers, business cards and show notes.",
+        ],
+      },
+      {
+        heading: "Keep it working",
+        paragraphs: [
+          "The code opens the link, not a copy of the music. You can keep editing the playlist and the same code keeps working. If you delete the playlist or change its link, make a new code.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I make a QR code for a Spotify playlist?",
+        a: "Copy the playlist's share link in Spotify, paste it into a QR code generator such as QR Vibe, and download the code. Test it with your phone camera before printing.",
+      },
+      {
+        q: "Will the QR code still work if I change the songs?",
+        a: "Yes. The code points to the playlist link, so edits to the songs show up for listeners without changing the code.",
+      },
+      {
+        q: "Do people need a Spotify account to open it?",
+        a: "The link opens in the Spotify app or in a web page. Playback options can depend on the listener's account and country.",
+      },
+    ],
+  },
 ];
 
 export function getGuide(slug: string) {
