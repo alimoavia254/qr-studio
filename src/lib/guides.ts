@@ -1608,6 +1608,68 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: "how-to-make-a-qr-code-for-a-google-maps-location",
+    title: "How to Make a QR Code for a Google Maps Location",
+    description:
+      "Send people to your shop, venue or meeting point with a Google Maps QR code. Copy the share link, make the code, and test it so directions open in one scan.",
+    excerpt:
+      "A Maps QR code opens your exact place in the phone's map app, so visitors can get directions without typing an address.",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    readMinutes: 4,
+    tool: { href: "/", label: "Make a QR code now" },
+    sections: [
+      {
+        heading: "Step 1: find your place and copy the link",
+        paragraphs: [
+          "Open Google Maps, search for your business, venue or the exact pin, then tap Share and copy the link. If your business is listed, use its listing so visitors also see your hours, photos and reviews. For a meeting point that is not listed, drop a pin and share that.",
+        ],
+      },
+      {
+        heading: "Step 2: make the QR code",
+        paragraphs: [
+          "Paste the link into the website box in QR Vibe, pick colors with strong contrast, optionally add your logo, wait for the live scan check to pass, then download PNG for screens or SVG for print. QR Vibe also has a dedicated location code generator if you prefer to enter coordinates.",
+        ],
+      },
+      {
+        heading: "Step 3: test on a real phone",
+        paragraphs: [
+          "Scan the code with your phone camera and confirm the right pin opens in the map app. Check it on both iPhone and Android if you can, because each may open a different default map app.",
+        ],
+      },
+      {
+        heading: "Good places to use it",
+        paragraphs: ["A location QR code is useful wherever people need to find you:"],
+        list: [
+          "Invitations, tickets and event posters.",
+          "Shop windows, flyers and delivery boxes.",
+          "Real estate signs and open house cards.",
+          "Business cards and appointment reminders.",
+        ],
+      },
+      {
+        heading: "Keep it working",
+        paragraphs: [
+          "The code stores the link, so it does not expire. If you move or the listing is replaced, make a new code and update your printed material.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I make a QR code for a Google Maps location?",
+        a: "Copy the share link for the place in Google Maps, paste it into a QR code generator such as QR Vibe, and download the code. Test it with your phone camera before printing.",
+      },
+      {
+        q: "Does a Google Maps QR code expire?",
+        a: "A code made with QR Vibe stores the link directly, so it does not expire. It stops being useful only if the place or its link changes.",
+      },
+      {
+        q: "Can I link to a place that is not a business?",
+        a: "Yes. Drop a pin in Google Maps, share it, and use that link for the code.",
+      },
+    ],
+  },
 ];
 
 export function getGuide(slug: string) {
