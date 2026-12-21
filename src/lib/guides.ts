@@ -1670,6 +1670,68 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: "how-to-make-a-qr-code-for-a-facebook-page",
+    title: "How to Make a QR Code for a Facebook Page",
+    description:
+      "Send people to your Facebook page, group or event with a QR code. Copy the page link, make the code, and test it so visitors can follow you in one scan.",
+    excerpt:
+      "A Facebook QR code opens your page directly, so customers can like, follow or message you without searching for your name.",
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    readMinutes: 4,
+    tool: { href: "/", label: "Make a QR code now" },
+    sections: [
+      {
+        heading: "Step 1: copy your page link",
+        paragraphs: [
+          "Open your Facebook page in a browser and copy the address from the address bar. It looks like facebook.com/yourpage. If your page still has a long numeric address, set a custom username in the page settings first, which gives a shorter link and a cleaner QR code.",
+        ],
+      },
+      {
+        heading: "Step 2: make the QR code",
+        paragraphs: [
+          "Paste the link into the website box in QR Vibe, choose colors with strong contrast, optionally add your logo, wait for the live scan check to pass, then download PNG for screens or SVG for print. The link is stored in the code, so the code does not expire.",
+        ],
+      },
+      {
+        heading: "Step 3: check what visitors see",
+        paragraphs: [
+          "Open the link in a private window to see the page the way a stranger sees it. Make sure the page is published, the cover photo and contact details are filled in, and the Message button works.",
+        ],
+      },
+      {
+        heading: "Good places to use it",
+        paragraphs: ["A Facebook QR code works wherever people are already holding a phone:"],
+        list: [
+          "Shop counters, windows and receipts.",
+          "Flyers, posters and event signs.",
+          "Business cards and packaging inserts.",
+          "Menus and table cards.",
+        ],
+      },
+      {
+        heading: "Pages, groups and events",
+        paragraphs: [
+          "The same steps work for a Facebook group or an event page. Copy that link instead. For a private group, new visitors will be asked to request to join, so tell them what to expect on the sign.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I make a QR code for my Facebook page?",
+        a: "Copy your page link from the browser, paste it into a QR code generator such as QR Vibe, and download the code. Test it with your phone camera before printing.",
+      },
+      {
+        q: "Does a Facebook QR code expire?",
+        a: "A code made with QR Vibe stores the link directly, so it does not expire. It stops working only if the page is deleted or its address changes.",
+      },
+      {
+        q: "Can I link to a Facebook group or event?",
+        a: "Yes. Copy the group or event link and use it for the code. Private groups will ask visitors to request to join.",
+      },
+    ],
+  },
 ];
 
 export function getGuide(slug: string) {
