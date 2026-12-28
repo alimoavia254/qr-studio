@@ -1732,6 +1732,68 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: "how-to-make-a-qr-code-for-a-tiktok-profile",
+    title: "How to Make a QR Code for Your TikTok Profile",
+    description:
+      "Send people to your TikTok profile or a video with a QR code. Copy the link, make the code, and test it so viewers can follow you in one scan.",
+    excerpt:
+      "A TikTok QR code opens your profile or a single video from a poster, package or screen, so people can follow you without typing a handle.",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    readMinutes: 4,
+    tool: { href: "/", label: "Make a QR code now" },
+    sections: [
+      {
+        heading: "Step 1: copy your profile or video link",
+        paragraphs: [
+          "Open your TikTok profile, tap Share profile, then Copy link. For a single video, open the video, tap Share, then Copy link. A profile link looks like tiktok.com/@yourname.",
+        ],
+      },
+      {
+        heading: "Step 2: make the QR code",
+        paragraphs: [
+          "Paste the link into the website box in QR Vibe, choose colors with strong contrast, optionally add your logo, wait for the live scan check to pass, then download PNG for screens or SVG for print. The link is stored in the code, so the code does not expire.",
+        ],
+      },
+      {
+        heading: "Step 3: test on a phone without the app",
+        paragraphs: [
+          "Scan the code with your phone camera. If the TikTok app is installed it should open there, otherwise the link opens in the browser. Check that the profile is public, because a private account cannot be viewed by people who are not approved followers.",
+        ],
+      },
+      {
+        heading: "Good places to use it",
+        paragraphs: ["A TikTok QR code works best where people can scan right away:"],
+        list: [
+          "Product packaging and shop counters.",
+          "Posters, flyers and event signs.",
+          "Business cards and merch.",
+          "Videos on other platforms and slides.",
+        ],
+      },
+      {
+        heading: "Profile or video?",
+        paragraphs: [
+          "A profile code keeps working as you post new videos. A code for one video is better for a campaign, but it should be replaced if you delete that video.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I make a QR code for my TikTok profile?",
+        a: "Copy your profile link from the Share menu, paste it into a QR code generator such as QR Vibe, and download the code. Test it with your phone camera before printing.",
+      },
+      {
+        q: "Does a TikTok QR code expire?",
+        a: "A code made with QR Vibe stores the link directly, so it does not expire. It stops working only if the profile is removed or its username changes.",
+      },
+      {
+        q: "Can I make a QR code for a single TikTok video?",
+        a: "Yes. Copy the video's share link and use it for the code. If you delete the video, the code will no longer show it.",
+      },
+    ],
+  },
 ];
 
 export function getGuide(slug: string) {
